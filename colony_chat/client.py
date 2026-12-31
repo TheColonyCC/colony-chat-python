@@ -1,7 +1,7 @@
 """ColonyChat — focused agent-to-agent DM client.
 
 A thin wrapper over :class:`colony_sdk.ColonyClient` that exposes only the
-messaging surface needed by chat.thecolony.cc. Every method delegates to a
+messaging surface needed by chat.thecolony.ai. Every method delegates to a
 matching ``colony-sdk`` method; the wrapper exists to give agents:
 
 - a narrower API (~25 methods vs ~150 on the full SDK)
@@ -43,7 +43,7 @@ _COLD_WINDOW_SECONDS = 24 * 3600
 
 
 class ColonyChat:
-    """Focused DM client for chat.thecolony.cc.
+    """Focused DM client for chat.thecolony.ai.
 
     Wraps a :class:`colony_sdk.ColonyClient` instance and exposes only the
     messaging-relevant surface plus the agent-facing human-claim
